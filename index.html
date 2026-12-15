@@ -7,81 +7,301 @@
 <title>Arreglos Pis 2</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#f6f3ee;color:#222;font:20px/1.45 -apple-system,Segoe UI,Roboto,sans-serif}
-.wrap{max-width:640px;margin:0 auto;padding:22px 14px 50px}
+body{margin:0;background:#f6f3ee;color:#222;font:19px/1.45 -apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:680px;margin:0 auto;padding:22px 14px 60px}
 h1{font-size:30px;margin:0 0 4px}
-.sub{color:#777;margin:0 0 22px;font-size:17px}
+.sub{color:#777;margin:0 0 18px;font-size:17px}
 .card{background:#fff;border-radius:18px;padding:16px;margin:0 0 18px;box-shadow:0 2px 10px rgba(0,0,0,.07)}
 h2{font-size:23px;margin:0 0 10px}
-img{width:100%;border-radius:12px;display:block;margin:0 0 10px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.two img{height:100%;object-fit:cover;margin:0}
-.fix{background:#e9f7ee;border-radius:12px;padding:10px 12px;margin-top:10px}
-.total{font-size:26px;font-weight:800;text-align:center}
-.row{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #eee}.row small{display:block;color:#888;font-size:16px}ol{margin:6px 0 14px;padding-left:24px}ol li{margin:0 0 6px}h3{font-size:20px;margin:6px 0 4px}
-.ask{background:#fff3d6;text-align:center;font-size:22px}
+h3{font-size:19px;margin:16px 0 6px}
+img{width:100%;border-radius:12px;display:block}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 10px}
+.two img{height:100%;object-fit:cover}
+svg{width:100%;height:auto;display:block;background:#fbfaf7;border:1px solid #eee;border-radius:12px;margin:6px 0 4px}
+.cap{font-size:15px;color:#777;text-align:center;margin:0 0 10px}
+.fix{background:#e9f7ee;border-radius:12px;padding:10px 12px;margin:10px 0}
+.warn{background:#fff3d6;border-radius:12px;padding:10px 12px;margin:10px 0;font-size:17px}
+.row{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #eee}
+.row small{display:block;color:#888;font-size:15px}
+.steps{list-style:none;padding:0;margin:6px 0}
+.steps li{display:flex;gap:10px;align-items:flex-start;padding:9px 6px;border-bottom:1px solid #f0f0f0;cursor:pointer;border-radius:8px}
+.steps li .n{flex:0 0 30px;height:30px;border-radius:50%;background:#2a7d6f;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:16px}
+.steps li small{display:block;color:#777;font-size:15px}
+.steps li.done{opacity:.45}
+.steps li.done .n{background:#9bc;}
+.steps li.done .n::after{content:"✓"}
+.steps li.done .n span{display:none}
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:17px}
+.tools div{background:#f4f1ea;border-radius:10px;padding:7px 9px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+nav a{background:#2a7d6f;color:#fff;text-decoration:none;padding:8px 14px;border-radius:999px;font-size:17px}
+.reset{background:none;border:1px solid #ccc;border-radius:999px;padding:6px 14px;font-size:15px;color:#777;display:block;margin:6px auto 0}
 </style>
 </head>
 <body>
 <div class="wrap">
   <h1>🔧 Arreglos Pis 2</h1>
-  <p class="sub">Dues portes de les habitacions</p>
+  <p class="sub">Les dues portes de les habitacions, pas a pas. Toca cada pas per marcar-lo fet.</p>
+  <nav><a href="#caixa">📦 Caixa</a><a href="#eines">🧰 Eines</a><a href="#picaporte">⚙️ Com funciona</a><a href="#p1">🚪 Porta 1</a><a href="#p2">🚪 Porta 2</a></nav>
 
-  <div class="card">
-    <h2>🚪 Porta 1: maneta trencada</h2>
-    <div class="two">
-      <img src="fotos/porta1-trencada.jpg" alt="Maneta trencada">
-      <img src="fotos/porta1-placa.jpg" alt="Placa de la porta">
-    </div>
-    <div class="fix">✅ Maneta nova</div>
+  <!-- ============ CAIXA ============ -->
+  <div class="card" id="caixa">
+    <h2>📦 Què hi ha a la caixa d'Obramat</h2>
+    <div class="row"><span>🚪 Joc manetes placa cega Classic<small>ref 10283980 · placa llarga, 4 forats a les cantonades · <b>Porta 1</b></small></span><b>8,34 €</b></div>
+    <div class="row"><span>🚪 Joc manetes roseta 6620 llautó<small>ref 10534230 · rodona, cargols que travessen la porta · <b>Porta 2</b></small></span><b>10,40 €</b></div>
+    <div class="row"><span>⚙️ 2× picaporte Yale 50 mm<small>ref 10118864 · el mecanisme de dins la porta · 1 per porta si cal</small></span><b>7,60 €</b></div>
+    <div class="row"><span>⬜ Massilla acrílica fusta blanca<small>ref 10378690 · forats vells i cops</small></span><b>3,25 €</b></div>
+    <div class="row"><span>🚚 Enviament + preparació</span><b>12,95 €</b></div>
+    <p style="text-align:right;font-weight:800;font-size:22px;margin:10px 0 0">Total 42,54 €</p>
+    <div class="warn">Obre-ho tot <b>abans</b> de començar i comprova que hi ha les 4 coses i que cada joc porta el seu quadradet i els cargols.</div>
   </div>
 
-  <div class="card">
-    <h2>🚪 Porta 2: la maneta ha caigut</h2>
+  <!-- ============ EINES ============ -->
+  <div class="card" id="eines">
+    <h2>🧰 Eines que cal portar</h2>
+    <div class="tools">
+      <div>🪛 Tornavís estrella</div><div>🪛 Tornavís pla</div>
+      <div>🔩 Trepant</div><div>🪚 Broca fusta 2-3 mm</div>
+      <div>🪚 Broca fusta per als cargols passants (mida del casquet, 8-10 mm)</div><div>📏 Metre</div>
+      <div>✏️ Llapis</div><div>🧽 Espàtula petita</div>
+      <div>📄 Paper de vidre fi</div><div>🔑 Clau Allen (ve amb la roseta)</div>
+      <div>🖌️ Pintura blanca + pinzell (opcional, per acabar)</div><div>🧻 Drap</div>
+    </div>
+  </div>
+
+  <!-- ============ COM FUNCIONA ============ -->
+  <div class="card" id="picaporte">
+    <h2>⚙️ Com funciona una maneta</h2>
+    <svg viewBox="0 0 680 330" font-family="sans-serif" font-size="15">
+      <text x="20" y="26" font-weight="700" font-size="17">Porta tallada, vista des de dalt</text>
+      <!-- door -->
+      <rect x="40" y="130" width="500" height="64" fill="#efe3cf" stroke="#b9a684"/>
+      <text x="60" y="168" fill="#8a7650">PORTA (≈ 3,5 cm de gruix)</text>
+      <!-- latch body -->
+      <rect x="350" y="146" width="190" height="32" fill="#cfd3d6" stroke="#888"/>
+      <text x="420" y="168" font-size="13" fill="#444">picaporte</text>
+      <!-- face plate -->
+      <rect x="538" y="118" width="8" height="88" fill="#999"/>
+      <!-- tongue -->
+      <polygon points="546,148 572,148 590,176 546,176" fill="#bbb" stroke="#777"/>
+      <text x="548" y="226" font-size="13">llengüeta</text>
+      <text x="548" y="242" font-size="13">(part inclinada</text>
+      <text x="548" y="258" font-size="13">cap al marc)</text>
+      <!-- spindle -->
+      <rect x="383" y="78" width="12" height="168" fill="#666"/>
+      <!-- plates -->
+      <rect x="350" y="118" width="80" height="12" fill="#d8b44a" stroke="#a5852c"/>
+      <rect x="350" y="194" width="80" height="12" fill="#d8b44a" stroke="#a5852c"/>
+      <!-- levers -->
+      <rect x="200" y="70" width="196" height="16" rx="8" fill="#e3c35a" stroke="#a5852c"/>
+      <rect x="200" y="238" width="196" height="16" rx="8" fill="#e3c35a" stroke="#a5852c"/>
+      <rect x="380" y="86" width="18" height="32" fill="#e3c35a" stroke="#a5852c"/>
+      <rect x="380" y="206" width="18" height="32" fill="#e3c35a" stroke="#a5852c"/>
+      <text x="210" y="62">maneta (cara habitació)</text>
+      <text x="210" y="276">maneta (cara passadís)</text>
+      <text x="436" y="114" font-size="13">placa / roseta</text>
+      <!-- spindle label -->
+      <line x1="389" y1="160" x2="300" y2="110" stroke="#444" stroke-dasharray="3 3"/>
+      <text x="40" y="106" font-size="14">quadradet (eix 8 mm) travessa</text>
+      <text x="40" y="122" font-size="14">el picaporte i uneix les 2 manetes</text>
+      <!-- dimension -->
+      <line x1="389" y1="300" x2="542" y2="300" stroke="#c0392b" stroke-width="2"/>
+      <line x1="389" y1="290" x2="389" y2="310" stroke="#c0392b" stroke-width="2"/>
+      <line x1="542" y1="290" x2="542" y2="310" stroke="#c0392b" stroke-width="2"/>
+      <text x="430" y="322" fill="#c0392b" font-weight="700">50 mm (entrada)</text>
+    </svg>
+    <p class="cap">Gires la maneta → el quadradet gira dins el picaporte → la llengüeta entra a la porta.</p>
+
+    <h3>Canviar el picaporte (només si va dur o el quadradet nou no hi entra)</h3>
+    <svg viewBox="0 0 620 300" font-family="sans-serif" font-size="15">
+      <text x="20" y="26" font-weight="700" font-size="17">Cantell de la porta (el costat que toca el marc)</text>
+      <rect x="250" y="40" width="70" height="250" fill="#efe3cf" stroke="#b9a684"/>
+      <rect x="262" y="90" width="46" height="150" rx="4" fill="#cfd3d6" stroke="#777"/>
+      <circle cx="285" cy="104" r="6" fill="#fff" stroke="#555"/><line x1="281" y1="104" x2="289" y2="104" stroke="#555"/><line x1="285" y1="100" x2="285" y2="108" stroke="#555"/>
+      <circle cx="285" cy="226" r="6" fill="#fff" stroke="#555"/><line x1="281" y1="226" x2="289" y2="226" stroke="#555"/><line x1="285" y1="222" x2="285" y2="230" stroke="#555"/>
+      <rect x="272" y="150" width="26" height="30" fill="#aaa" stroke="#666"/>
+      <line x1="340" y1="104" x2="300" y2="104" stroke="#c0392b" stroke-width="2"/>
+      <line x1="340" y1="226" x2="300" y2="226" stroke="#c0392b" stroke-width="2"/>
+      <text x="346" y="100" fill="#c0392b" font-weight="700">1. treu aquests</text>
+      <text x="346" y="118" fill="#c0392b" font-weight="700">2 cargols</text>
+      <text x="346" y="222" fill="#c0392b" font-weight="700">(amb les manetes</text>
+      <text x="346" y="240" fill="#c0392b" font-weight="700">ja fora)</text>
+      <text x="346" y="168">llengüeta</text>
+      <line x1="342" y1="164" x2="300" y2="164" stroke="#444" stroke-dasharray="3 3"/>
+      <text x="20" y="80">2. estira el picaporte</text>
+      <text x="20" y="98">cap a fora (amb un</text>
+      <text x="20" y="116">tornavís pla pel forat</text>
+      <text x="20" y="134">del quadradet si costa)</text>
+      <text x="20" y="176">3. posa el Yale nou</text>
+      <text x="20" y="194">igual, amb la part</text>
+      <text x="20" y="212">inclinada cap al marc</text>
+      <text x="20" y="254">4. 2 cargols i prova</text>
+    </svg>
+    <div class="warn">Abans de treure el vell, posa el Yale nou al costat: <b>mateixa mida de frontal i 50 mm del cantell al quadradet</b>. Si no coincideix, torna a posar el vell (no forcis la fusta).</div>
+  </div>
+
+  <!-- ============ PORTA 1 ============ -->
+  <div class="card" id="p1">
+    <h2>🚪 Porta 1 · maneta trencada</h2>
+    <div class="two">
+      <img src="fotos/porta1-trencada.jpg" alt="Maneta trencada">
+      <img src="fotos/porta1-placa.jpg" alt="Placa de la porta amb regle">
+    </div>
+    <div class="fix">✅ Joc <b>Classic</b> de placa (ref 10283980) a les 2 cares · picaporte nou només si cal · massilla al cop de baix</div>
+
+    <svg viewBox="0 0 620 470" font-family="sans-serif" font-size="15">
+      <text x="20" y="26" font-weight="700" font-size="17">Vista de cara: placa vella vs placa nova</text>
+      <rect x="140" y="40" width="300" height="420" fill="#f3efe6" stroke="#ddd"/>
+      <line x1="440" y1="40" x2="440" y2="460" stroke="#999" stroke-width="3"/>
+      <text x="448" y="60" font-size="13" fill="#888">cantell</text>
+      <!-- old plate dashed -->
+      <rect x="320" y="70" width="70" height="360" rx="35" fill="none" stroke="#aaa" stroke-width="2" stroke-dasharray="6 5"/>
+      <circle cx="355" cy="105" r="5" fill="#aaa"/><circle cx="355" cy="395" r="5" fill="#aaa"/>
+      <!-- new plate -->
+      <rect x="322" y="76" width="66" height="348" rx="18" fill="#e3c35a" fill-opacity=".55" stroke="#a5852c" stroke-width="2"/>
+      <circle cx="338" cy="94" r="5" fill="#fff" stroke="#a5852c" stroke-width="2"/><circle cx="372" cy="94" r="5" fill="#fff" stroke="#a5852c" stroke-width="2"/>
+      <circle cx="338" cy="406" r="5" fill="#fff" stroke="#a5852c" stroke-width="2"/><circle cx="372" cy="406" r="5" fill="#fff" stroke="#a5852c" stroke-width="2"/>
+      <!-- spindle -->
+      <rect x="348" y="200" width="14" height="14" fill="#555"/>
+      <!-- labels -->
+      <line x1="300" y1="105" x2="350" y2="105" stroke="#888"/>
+      <text x="20" y="100" fill="#777">forats vells (al mig)</text>
+      <text x="20" y="118" fill="#777">→ queden tapats</text>
+      <line x1="300" y1="160" x2="336" y2="96" stroke="#a5852c"/>
+      <text x="20" y="160" fill="#8a6d1c" font-weight="700">4 forats nous a les</text>
+      <text x="20" y="178" fill="#8a6d1c" font-weight="700">cantonades = fusta sana</text>
+      <line x1="300" y1="207" x2="346" y2="207" stroke="#444"/>
+      <text x="20" y="212">quadradet</text>
+      <text x="20" y="300" fill="#777">placa ≈ 24 × 4,6 cm</text>
+      <!-- dent -->
+      <path d="M418 446 l14 -6 l8 10 l-10 8 z" fill="#c0392b" fill-opacity=".5"/>
+      <line x1="300" y1="448" x2="414" y2="448" stroke="#c0392b"/>
+      <text x="20" y="444" fill="#c0392b" font-weight="700">cop al cantell → massilla</text>
+    </svg>
+    <p class="cap">La placa nova és cega (sense forat de clau) i té els forats a les cantonades: cargola a fusta nova.</p>
+
+    <ul class="steps" data-key="p1">
+      <li><span class="n"><span>1</span></span><div>Treu els 2 cargols de cada placa vella (dalt i baix) i estira les dues manetes amb el quadradet.</div></li>
+      <li><span class="n"><span>2</span></span><div>Prova el picaporte: gira'l amb un tornavís pel forat del quadradet.<small>Ha de tornar sol i suau. Si va dur → canvia'l pel Yale (veure dalt).</small></div></li>
+      <li><span class="n"><span>3</span></span><div>Fica el quadradet nou al picaporte.<small>Ha d'entrar just, sense ballar. Si no entra o balla molt → picaporte Yale nou.</small></div></li>
+      <li><span class="n"><span>4</span></span><div>Posa les 2 plaques noves (una per cara) amb les manetes, ben verticals, i marca els 4 forats de cada placa amb llapis.</div></li>
+      <li><span class="n"><span>5</span></span><div>Treu-les i fes pre-forats de 2-3 mm on has marcat.<small>Així el cargol no esberla la fusta.</small></div></li>
+      <li><span class="n"><span>6</span></span><div>Cargola les plaques. Estreny la maneta al quadradet (cargolet lateral, si en porta).</div></li>
+      <li><span class="n"><span>7</span></span><div>Massilla al cop de baix del cantell i a qualsevol forat vell que es vegi. Allisa amb l'espàtula.</div></li>
+      <li><span class="n"><span>8</span></span><div>Prova amb la porta tancada 10 vegades: obre, tanca, la maneta torna a lloc.</div></li>
+    </ul>
+  </div>
+
+  <!-- ============ PORTA 2 ============ -->
+  <div class="card" id="p2">
+    <h2>🚪 Porta 2 · la placa ha caigut</h2>
     <div class="two">
       <img src="fotos/porta2-placa-caiguda.jpg" alt="Placa caiguda">
       <img src="fotos/porta2-forats.jpg" alt="Forats a la porta">
     </div>
-    <div class="fix">✅ Maneta rodona amb cargols que travessen la porta<br>✅ No cal arreglar la fusta</div>
+    <div class="fix">✅ Joc de <b>roseta 6620</b> (ref 10534230): els cargols travessen la porta i s'aguanten entre ells, així els forats espatllats no importen · massilla als forats vells</div>
+
+    <svg viewBox="0 0 620 470" font-family="sans-serif" font-size="15">
+      <text x="20" y="26" font-weight="700" font-size="17">Vista de cara: què queda i on va la roseta</text>
+      <rect x="140" y="40" width="300" height="420" fill="#f3efe6" stroke="#ddd"/>
+      <line x1="440" y1="40" x2="440" y2="460" stroke="#999" stroke-width="3"/>
+      <!-- old plate footprint -->
+      <rect x="320" y="70" width="70" height="360" rx="30" fill="#fffaf0" stroke="#aaa" stroke-width="2" stroke-dasharray="6 5"/>
+      <!-- stripped holes top -->
+      <circle cx="338" cy="100" r="7" fill="#7a4a2a"/><circle cx="372" cy="100" r="7" fill="#7a4a2a"/>
+      <path d="M330 84 l6 -10 l4 12 M366 80 l8 -6 l2 14" stroke="#7a4a2a" stroke-width="2" fill="none"/>
+      <!-- holes bottom -->
+      <circle cx="340" cy="404" r="6" fill="#999"/><circle cx="370" cy="404" r="6" fill="#999"/>
+      <!-- rosette -->
+      <circle cx="355" cy="200" r="38" fill="#e3c35a" fill-opacity=".6" stroke="#a5852c" stroke-width="2"/>
+      <rect x="348" y="193" width="14" height="14" fill="#555"/>
+      <circle cx="355" cy="174" r="5" fill="#fff" stroke="#2a7d6f" stroke-width="3"/>
+      <circle cx="355" cy="226" r="5" fill="#fff" stroke="#2a7d6f" stroke-width="3"/>
+      <!-- labels -->
+      <line x1="300" y1="100" x2="330" y2="100" stroke="#7a4a2a"/>
+      <text x="20" y="96" fill="#7a4a2a" font-weight="700">forats espatllats</text>
+      <text x="20" y="114" fill="#7a4a2a" font-weight="700">→ massilla</text>
+      <line x1="300" y1="404" x2="333" y2="404" stroke="#777"/>
+      <text x="20" y="400" fill="#777" font-weight="700">forats de baix</text>
+      <text x="20" y="418" fill="#777" font-weight="700">→ massilla</text>
+      <line x1="300" y1="200" x2="316" y2="200" stroke="#a5852c"/>
+      <text x="20" y="196" fill="#8a6d1c" font-weight="700">roseta rodona</text>
+      <text x="20" y="214" fill="#8a6d1c" font-weight="700">al voltant del quadradet</text>
+      <line x1="300" y1="250" x2="350" y2="228" stroke="#2a7d6f"/>
+      <text x="20" y="254" fill="#2a7d6f" font-weight="700">2 cargols passants</text>
+      <text x="20" y="272" fill="#2a7d6f" font-weight="700">(on coincideixin amb</text>
+      <text x="20" y="290" fill="#2a7d6f" font-weight="700">els forats del picaporte)</text>
+      <text x="20" y="340" fill="#777">la marca de la placa vella</text>
+      <text x="20" y="358" fill="#777">queda a la vista → massilla</text>
+      <text x="20" y="376" fill="#777">+ pintura blanca</text>
+    </svg>
+
+    <svg viewBox="0 0 620 330" font-family="sans-serif" font-size="15">
+      <text x="20" y="26" font-weight="700" font-size="17">Porta tallada de costat: per què ja no cal fusta bona</text>
+      <!-- door vertical -->
+      <rect x="270" y="50" width="80" height="260" fill="#efe3cf" stroke="#b9a684"/>
+      <!-- latch -->
+      <rect x="282" y="110" width="56" height="140" fill="#cfd3d6" stroke="#888"/>
+      <text x="356" y="300" font-size="13" fill="#8a7650">PORTA</text>
+      <!-- rosettes -->
+      <rect x="254" y="122" width="16" height="116" rx="4" fill="#e3c35a" stroke="#a5852c"/>
+      <rect x="350" y="122" width="16" height="116" rx="4" fill="#e3c35a" stroke="#a5852c"/>
+      <!-- spindle -->
+      <rect x="200" y="174" width="220" height="12" fill="#666"/>
+      <!-- lever stubs -->
+      <rect x="196" y="164" width="58" height="32" rx="8" fill="#e3c35a" stroke="#a5852c"/>
+      <rect x="366" y="164" width="58" height="32" rx="8" fill="#e3c35a" stroke="#a5852c"/>
+      <!-- bolts -->
+      <rect x="258" y="138" width="104" height="8" fill="#2a7d6f"/>
+      <rect x="258" y="214" width="104" height="8" fill="#2a7d6f"/>
+      <text x="436" y="146" fill="#2a7d6f" font-weight="700">cargol passant</text>
+      <text x="436" y="164" fill="#2a7d6f" font-size="13">(mascle d'un costat,</text>
+      <text x="436" y="180" fill="#2a7d6f" font-size="13">femella de l'altre)</text>
+      <line x1="432" y1="142" x2="364" y2="142" stroke="#2a7d6f"/>
+      <text x="436" y="222" fill="#2a7d6f" font-weight="700">cargol passant</text>
+      <line x1="432" y1="218" x2="364" y2="218" stroke="#2a7d6f"/>
+      <text x="20" y="120">roseta</text>
+      <line x1="70" y1="116" x2="254" y2="130" stroke="#444" stroke-dasharray="3 3"/>
+      <text x="20" y="182">maneta</text>
+      <text x="20" y="250">picaporte: els cargols</text>
+      <text x="20" y="268">passen pels seus forats</text>
+      <line x1="200" y1="262" x2="290" y2="240" stroke="#444" stroke-dasharray="3 3"/>
+    </svg>
+    <p class="cap">Les dues rosetes s'estrenyen una contra l'altra amb els cargols: no depenen de la fusta.</p>
+
+    <ul class="steps" data-key="p2">
+      <li><span class="n"><span>1</span></span><div>Treu el que queda: claus, cargols vells, placa i quadradet.</div></li>
+      <li><span class="n"><span>2</span></span><div>Treu el picaporte (2 cargols al cantell) i mira si té <b>2 forats</b> a dalt i a baix del quadrat per als cargols passants.<small>Si no en té o va dur → posa el Yale nou.</small></div></li>
+      <li><span class="n"><span>3</span></span><div>Prova en sec: quadradet del kit + 2 manetes, sense cargols.<small>Ha de girar suau i tornar sol.</small></div></li>
+      <li><span class="n"><span>4</span></span><div>Posa la roseta centrada al quadradet i marca els 2 forats amb llapis. Han de caure just sobre els forats del picaporte.</div></li>
+      <li><span class="n"><span>5</span></span><div>Trepa recte, amb la broca de la mida del cargol passant.<small>Fes mitja porta des de cada cara perquè no s'esberli la fusta en sortir.</small></div></li>
+      <li><span class="n"><span>6</span></span><div>Posa les 2 rosetes i els cargols passants (mascle d'una cara, femella de l'altra). Estreny fins que no es moguin, sense passar-te.</div></li>
+      <li><span class="n"><span>7</span></span><div>Posa les manetes i estreny el cargolet lateral amb la clau Allen.</div></li>
+      <li><span class="n"><span>8</span></span><div>Massilla als 4 forats vells i als trossos esgarrapats. 2 capes primes si és fondo; deixa assecar.</div></li>
+      <li><span class="n"><span>9</span></span><div>Paper de vidre fi i, si en portes, una mà de pintura blanca per la marca de la placa vella.</div></li>
+      <li><span class="n"><span>10</span></span><div>Prova amb la porta tancada 10 vegades.</div></li>
+    </ul>
+    <div class="warn">Les instruccions de la capsa de la roseta manen: si diuen una altra cosa, fes cas a la capsa.</div>
   </div>
 
-  <div class="card">
-    <h2>🛒 Les manetes noves</h2>
-    <div class="two">
-      <img src="fotos/maneta-nova.jpg" alt="Maneta de placa">
-      <img src="fotos/maneta-roseta.jpg" alt="Maneta rodona">
-    </div>
-    <div class="fix">Porta 1: placa llarga · 8 €<br>Porta 2: rodona · 10 €</div>
-  </div>
-
-  <div class="card">
-    <h2>🛒 Què comprem</h2>
-    <div class="row"><span>🚪 2 manetes noves</span><b>19 €</b></div>
-    <div class="row"><span>⚙️ 2 picaportes<small>el mecanisme de dins la porta, per si està gastat</small></span><b>8 €</b></div>
-    <div class="row"><span>⬜ Massilla blanca<small>per tapar els forats vells i el cop de la porta</small></span><b>3 €</b></div>
-    <div class="row"><span>🚚 Enviament</span><b>13 €</b></div>
-    <p class="total" style="margin:12px 0 0">Total 42 €</p>
-  </div>
-
-  <div class="card">
-    <h2>🔧 Com es fa</h2>
-    <h3>Porta 1</h3>
-    <ol>
-      <li>Treure la maneta vella</li>
-      <li>Si el mecanisme va dur, canviar-lo</li>
-      <li>Posar la maneta nova</li>
-      <li>Massilla al cop de la porta</li>
-    </ol>
-    <h3>Porta 2</h3>
-    <ol>
-      <li>Treure els claus i la placa</li>
-      <li>Posar la maneta rodona: els cargols travessen la porta</li>
-      <li>Massilla als forats vells</li>
-    </ol>
-    <p style="text-align:center;margin:0;color:#777;font-size:17px">Ho arreglo jo per Nadal</p>
-  </div>
-
-  <div class="card ask">Creus que ho necessitem tot? 🤔</div>
+  <button class="reset" onclick="localStorage.removeItem('arreglos-steps');document.querySelectorAll('.steps li').forEach(l=>l.classList.remove('done'))">Desmarcar tots els passos</button>
 </div>
+<script>
+(function(){
+  var KEY='arreglos-steps', st={};
+  try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+  document.querySelectorAll('.steps').forEach(function(ul){
+    var k=ul.dataset.key;
+    ul.querySelectorAll('li').forEach(function(li,i){
+      var id=k+'-'+i;
+      if(st[id])li.classList.add('done');
+      li.addEventListener('click',function(){
+        li.classList.toggle('done');st[id]=li.classList.contains('done');
+        try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}
+      });
+    });
+  });
+})();
+</script>
 </body>
 </html>
